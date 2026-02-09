@@ -1,0 +1,62 @@
+[gd_scene load_steps=5 format=3 uid="uid://dnedxtyj0rxki"]
+
+[ext_resource type="Script" path="res://ui.gd" id="1_d7dlt"]
+[ext_resource type="FontFile" uid="uid://d0ihyhdxrx2vc" path="res://assets/Kenney Thick.ttf" id="2_3fk4v"]
+[ext_resource type="Texture2D" uid="uid://d0rqse1de1sh0" path="res://assets/heart.png" id="3_cb8cl"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_clg0f"]
+font = ExtResource("2_3fk4v")
+font_size = 48
+outline_size = 16
+outline_color = Color(0, 0, 0, 1)
+
+[node name="HUD" type="MarginContainer"]
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 13.0
+offset_top = 6.0
+offset_right = 13.0
+offset_bottom = 103.0
+grow_horizontal = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 20
+script = ExtResource("1_d7dlt")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Score" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "100"
+label_settings = SubResource("LabelSettings_clg0f")
+
+[node name="LifeCounter" type="HBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="L1" type="TextureRect" parent="HBoxContainer/LifeCounter"]
+layout_mode = 2
+texture = ExtResource("3_cb8cl")
+stretch_mode = 2
+
+[node name="L2" type="TextureRect" parent="HBoxContainer/LifeCounter"]
+layout_mode = 2
+texture = ExtResource("3_cb8cl")
+stretch_mode = 2
+
+[node name="L3" type="TextureRect" parent="HBoxContainer/LifeCounter"]
+layout_mode = 2
+texture = ExtResource("3_cb8cl")
+stretch_mode = 2
+
+[node name="L4" type="TextureRect" parent="HBoxContainer/LifeCounter"]
+layout_mode = 2
+texture = ExtResource("3_cb8cl")
+stretch_mode = 2
+
+[node name="L5" type="TextureRect" parent="HBoxContainer/LifeCounter"]
+layout_mode = 2
+texture = ExtResource("3_cb8cl")
+stretch_mode = 2

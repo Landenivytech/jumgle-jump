@@ -1,0 +1,6 @@
+CorrelationId: 61b71de1-1f65-4f0c-b633-dea37b636abd
+UTC DateTime: 02/07/2026 19:50:29
+
+The following files/folders have not been downloaded
+0. jumgle-jump-for-ivytech/.godot/editor/favorites
+1. jumgle-jump-for-ivytech/.godot/editor/favorites.Node

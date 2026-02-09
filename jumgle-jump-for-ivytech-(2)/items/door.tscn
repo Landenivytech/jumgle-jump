@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://dhyuweb0yiy54"]
+
+[ext_resource type="Texture2D" uid="uid://s10f76pgsl04" path="res://assets/environment/props.png" id="1_40vqb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_21evq"]
+size = Vector2(22, 33)
+
+[node name="Door" type="Area2D"]
+collision_layer = 2
+collision_mask = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_40vqb")
+offset = Vector2(0, -8)
+region_enabled = true
+region_rect = Rect2(13.6001, 62.7558, 21.9784, 33.7797)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_21evq")
